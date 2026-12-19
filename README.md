@@ -159,6 +159,10 @@ Users can also download the CSV template directly from the upload interface to u
 - Stale session files are cleaned up when the application launches again after an unexpected shutdown.
 - Temporary session data is excluded from Git tracking.
 
+## 🎬 Project Demonstration
+
+[▶️ Watch the DataInsight demonstration on YouTube](https://youtu.be/Jx50mMNuep0)
+
 ## 🎓 Academic Background
 
 This project was developed to apply practical skills gained through Python programming and data analysis learning.
