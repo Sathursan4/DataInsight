@@ -1,0 +1,8 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+data/session_uploads/*
+!data/session_uploads/.gitkeep
+.DS_Store
